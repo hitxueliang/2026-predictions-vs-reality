@@ -1,0 +1,15 @@
+name: Correct a verdict or add a prediction
+description: Tell us what is wrong or missing, with a source.
+body:
+  - type: input
+    id: prediction
+    attributes: {label: Which prediction?}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: Link to the original prediction or evidence}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: What should change, and why?}
+    validations: {required: true}
