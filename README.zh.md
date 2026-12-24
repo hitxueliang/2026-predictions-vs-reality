@@ -40,6 +40,44 @@
 | ⚖️ 有争议 | IBM | [IBM 会在 2026 年底前实现量子优势](https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance) | IBM 7 月宣布实现，但当时三篇论文均为预印本，仍待学界认定。 [证据](https://postquantum.com/industry-news/ibm-three-quantum-advantage-papers/) |
 <!-- /table -->
 
+## 轮到你猜 2027 年了
+
+29 条明年到期的预测，每条都写明打算怎么判定。[选出你的答案](https://hitxueliang.github.io/2026-predictions-vs-reality/#picks)，收藏仓库，2027 年 12 月回来看结果。
+
+<!-- next -->
+| 谁 | 预测 | 判定标准（英文） |
+|---|---|---|
+| Tomasz Tunguz | [英伟达在新增 AI GPU 收入中的份额降到 50%](https://tomtunguz.com/2027-predictions/) | Published analyst estimates put the share at 50% or lower. |
+| Tomasz Tunguz | [GPU 价格比 2026 年均价翻倍](https://tomtunguz.com/2027-predictions/) | The Silicon Data index he cites shows average hourly rents at twice the 2026 level. |
+| Tomasz Tunguz | [美国开源模型开始超过中国开源模型](https://tomtunguz.com/2027-predictions/) | A US model holds the top open-weight score on the Artificial Analysis index in December. |
+| Tomasz Tunguz | [到 12 月，手机能本地运行 Claude Fable 5.2 级别的模型](https://tomtunguz.com/2027-predictions/) | An independent benchmark puts a model running fully on a phone level with Fable 5.2. |
+| Tomasz Tunguz | [2027 年美国新批数据中心降为零](https://tomtunguz.com/2027-predictions/) | No new permit is found. A single one makes this a miss. |
+| Tomasz Tunguz | [谷歌在 2027 年底成为领先的 AI 实验室](https://tomtunguz.com/2027-predictions/) | Google leads on the measures he named: OpenRouter token share and the Artificial Analysis price–capability frontier. |
+| Tomasz Tunguz | [AI 智能体带来的交易占电商金额的 30%](https://tomtunguz.com/2027-predictions/) | A credible industry measurement reports 30% or more by value. |
+| Tomasz Tunguz | [2027 年风投支持的科技公司并购额超过 4000 亿美元](https://tomtunguz.com/2027-predictions/) | PitchBook's US venture-backed acquisition total, excluding IPOs. |
+| Tomasz Tunguz | [AI 广告拿下搜索广告收入的 10%](https://tomtunguz.com/2027-predictions/) | AI ad revenue reaches about $25B at an annual rate by Q4, the figure he gave. |
+| Sapphire Ventures | [OpenAI 收购 Sierra，Sam Altman 与 Bret Taylor 互换职位](https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/) | Both parts happen. The deal alone counts as partly. |
+| Sapphire Ventures | [Anthropic 收购一家大型老牌软件公司](https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/) | A deal is announced for a company on the scale of the ones they name, such as Salesforce or ServiceNow. |
+| Sapphire Ventures | [40 家 AI 原生公司年经常性收入达到 10 亿美元](https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/) | Sapphire's own count, or a comparable public one, reaches 40. |
+| Sapphire Ventures | [Meta 的 Muse 在 2027 年底用户超过 1 亿](https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/) | Meta or a third-party tracker reports 100M or more. |
+| Sapphire Ventures | [一次借助 AI 的网络攻击造成超过 100 亿美元损失](https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/) | A credible estimate for one attack reaches $10B, with AI use documented. |
+| Sapphire Ventures | [实体 AI 领域出现首家估值千亿美元的公司](https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/) | A robotics or physical AI company raises money or trades at $100B or more. |
+| Elon Musk | [最迟 2027 年出现比任何人都聪明的 AI](https://www.rev.com/transcripts/musk-speaks-at-wef) | Likely to be disputed, because no agreed test exists. |
+| Gary Marcus | [2026 和 2027 年都不会实现 AGI](https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026) | The opposite bet to Musk's, with the same measurement problem. |
+| Daniel Kokotajlo | [2027 年 AI 研究更可能实现完全自动化](https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil) | A leading lab shows AI research running without human researchers, confirmed from outside. |
+| Ege Erdil | [AI 能通关 Steam 上的任何游戏](https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil) | One system completes a broad, independently chosen sample of games. |
+| Dario Amodei | [Anthropic 的目标：到 2027 年，可解释性研究能可靠发现大多数模型问题](https://www.darioamodei.com/post/the-urgency-of-interpretability) | Independent researchers confirm it. A company statement alone will be marked disputed. |
+| Jensen Huang | [英伟达 2025 至 2027 年收入至少 1 万亿美元](https://blogs.nvidia.com/blog/gtc-2026-news/) | Added up from Nvidia's filings. |
+| UBS | [2027 年全球 AI 资本开支达到 1.4 万亿美元](https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-price-end-151502733.html) | UBS's own later estimate for 2027. |
+| Gartner | [到 2027 年底，超过 40% 的 AI 智能体项目会被取消](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) | A published survey measures actual cancellations. |
+| Forrester | [至少两个国家把数据中心电费保护变成电价规则或同等义务](https://www.forrester.com/blogs/predictions-2027-ai-slingshots-environmental-sustainability-from-promises-to-action/) | Two national governments or regulators adopt such rules. |
+| AMD | [Anthropic 在 2027 年上半年开始部署首个 1 吉瓦的 AMD MI450 GPU](https://ir.amd.com/news-events/press-releases/detail/1292/) | Either company confirms that deployment began by 30 June. |
+| OpenAI | [OpenAI 在 2027 年公布首款消费级硬件](https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/) | An official reveal. Leaks do not count. |
+| Tesla | [Optimus 最早可能在 2027 年下半年对外销售](https://electrek.co/2026/08/20/tesla-jpmorgan-fremont-fsd-v15-hw4-optimus-2027/) | A robot is delivered to a paying outside customer. "Could" means no sale is not a miss. |
+| 1X | [NEO 人形机器人年产能到 2027 年底向 10 万台以上扩张](https://www.1x.tech/discover/neo-factory) | 1X reports an annual rate near 100,000. |
+| RJ Scaringe | [Rivian 在 2027 年实现脱手、脱眼驾驶](https://techcrunch.com/2026/03/19/uber-taps-rivian-to-build-robotaxis-in-deal-worth-up-to-1-25b/) | Customers can use it on public roads. |
+<!-- /next -->
+
 ## 判定规则
 
 - **成真 / 落空**：说法足够具体，证据清楚。
@@ -52,9 +90,7 @@
 
 ## 不同意某个判定？
 
-请带上来源[提交 issue](https://github.com/hitxueliang/2026-predictions-vs-reality/issues/new/choose)，或修改 [`data/predictions.json`](data/predictions.json) 后运行 `node scripts/build.mjs`。
-
-2027 年到期的预测记录在 [`data/2027.json`](data/2027.json)，将于 2027 年 12 月核对。
+请带上来源[提交 issue](https://github.com/hitxueliang/2026-predictions-vs-reality/issues/new/choose)，或修改 [`data/predictions.json`](data/predictions.json)、[`data/2027.json`](data/2027.json) 后运行 `node scripts/build.mjs`。
 
 ## 说明
 

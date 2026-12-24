@@ -40,6 +40,44 @@ Percentages are the confidence the author stated at the time.
 | ⚖️ Disputed | IBM | [IBM will deliver quantum advantage by the end of 2026.](https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance) | IBM declared it in July on three results. An independent review noted that all three were preprints and called the claim one "awaiting community adjudication". [evidence](https://postquantum.com/industry-news/ibm-three-quantum-advantage-papers/) |
 <!-- /table -->
 
+## Now call 2027
+
+29 predictions that come due next year, each with the test we plan to use. [Make your picks](https://hitxueliang.github.io/2026-predictions-vs-reality/#picks), then star the repo to find it again in December 2027.
+
+<!-- next -->
+| Who | Prediction | Counts if |
+|---|---|---|
+| Tomasz Tunguz | [Nvidia's share of new AI GPU revenue falls to 50%.](https://tomtunguz.com/2027-predictions/) | Published analyst estimates put the share at 50% or lower. |
+| Tomasz Tunguz | [GPU prices double from their 2026 average.](https://tomtunguz.com/2027-predictions/) | The Silicon Data index he cites shows average hourly rents at twice the 2026 level. |
+| Tomasz Tunguz | [US open-source models begin to exceed Chinese open-source models.](https://tomtunguz.com/2027-predictions/) | A US model holds the top open-weight score on the Artificial Analysis index in December. |
+| Tomasz Tunguz | [Phones run a Claude Fable 5.2 class model locally by December.](https://tomtunguz.com/2027-predictions/) | An independent benchmark puts a model running fully on a phone level with Fable 5.2. |
+| Tomasz Tunguz | [New US data-center permits fall to zero in 2027.](https://tomtunguz.com/2027-predictions/) | No new permit is found. A single one makes this a miss. |
+| Tomasz Tunguz | [Google ends 2027 as the leading AI lab.](https://tomtunguz.com/2027-predictions/) | Google leads on the measures he named: OpenRouter token share and the Artificial Analysis price–capability frontier. |
+| Tomasz Tunguz | [Agentic commerce reaches 30% of ecommerce volume by value.](https://tomtunguz.com/2027-predictions/) | A credible industry measurement reports 30% or more by value. |
+| Tomasz Tunguz | [Venture-backed tech M&A finishes 2027 above $400b.](https://tomtunguz.com/2027-predictions/) | PitchBook's US venture-backed acquisition total, excluding IPOs. |
+| Tomasz Tunguz | [AI advertising captures 10% of search ad revenue.](https://tomtunguz.com/2027-predictions/) | AI ad revenue reaches about $25B at an annual rate by Q4, the figure he gave. |
+| Sapphire Ventures | [OpenAI buys Sierra, and Sam Altman and Bret Taylor switch roles.](https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/) | Both parts happen. The deal alone counts as partly. |
+| Sapphire Ventures | [Anthropic buys a major software incumbent.](https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/) | A deal is announced for a company on the scale of the ones they name, such as Salesforce or ServiceNow. |
+| Sapphire Ventures | [40 AI-native companies reach $1B in ARR.](https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/) | Sapphire's own count, or a comparable public one, reaches 40. |
+| Sapphire Ventures | [Meta's Muse ends 2027 with 100M+ users.](https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/) | Meta or a third-party tracker reports 100M or more. |
+| Sapphire Ventures | [An AI-enabled cyberattack causes $10B+ in damages.](https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/) | A credible estimate for one attack reaches $10B, with AI use documented. |
+| Sapphire Ventures | [Physical AI gets its first $100B valuation.](https://sapphireventures.com/blog/2027-outlook-10-ai-predictions-enterprise/) | A robotics or physical AI company raises money or trades at $100B or more. |
+| Elon Musk | [AI smarter than any human, "no later than next year".](https://www.rev.com/transcripts/musk-speaks-at-wef) | Likely to be disputed, because no agreed test exists. |
+| Gary Marcus | [We won't get to AGI in 2026 (or 7).](https://garymarcus.substack.com/p/six-or-seven-predictions-for-ai-2026) | The opposite bet to Musk's, with the same measurement problem. |
+| Daniel Kokotajlo | [AI research is more likely than not to be fully automated during 2027.](https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil) | A leading lab shows AI research running without human researchers, confirmed from outside. |
+| Ege Erdil | [AIs will be able to beat any video game on Steam.](https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil) | One system completes a broad, independently chosen sample of games. |
+| Dario Amodei | [Anthropic's goal: interpretability can reliably detect most model problems by 2027.](https://www.darioamodei.com/post/the-urgency-of-interpretability) | Independent researchers confirm it. A company statement alone will be marked disputed. |
+| Jensen Huang | [Nvidia sees at least $1 trillion in revenue from 2025 through 2027.](https://blogs.nvidia.com/blog/gtc-2026-news/) | Added up from Nvidia's filings. |
+| UBS | [Global AI capital spending reaches $1.4 trillion in 2027.](https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-price-end-151502733.html) | UBS's own later estimate for 2027. |
+| Gartner | [Over 40% of agentic AI projects will be canceled by the end of 2027.](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027) | A published survey measures actual cancellations. |
+| Forrester | [At least two countries turn data-center ratepayer protection into tariffs or equivalent obligations.](https://www.forrester.com/blogs/predictions-2027-ai-slingshots-environmental-sustainability-from-promises-to-action/) | Two national governments or regulators adopt such rules. |
+| AMD | [Anthropic begins deploying its first gigawatt of AMD MI450 GPUs in the first half of 2027.](https://ir.amd.com/news-events/press-releases/detail/1292/) | Either company confirms that deployment began by 30 June. |
+| OpenAI | [OpenAI reveals its first consumer hardware device in 2027.](https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/) | An official reveal. Leaks do not count. |
+| Tesla | [External Optimus sales could start as early as the second half of 2027.](https://electrek.co/2026/08/20/tesla-jpmorgan-fremont-fsd-v15-hw4-optimus-2027/) | A robot is delivered to a paying outside customer. "Could" means no sale is not a miss. |
+| 1X | [NEO production is expected to scale toward 100,000+ units annually by the end of 2027.](https://www.1x.tech/discover/neo-factory) | 1X reports an annual rate near 100,000. |
+| RJ Scaringe | [Rivian gets to hands-off, eyes-off driving in 2027.](https://techcrunch.com/2026/03/19/uber-taps-rivian-to-build-robotaxis-in-deal-worth-up-to-1-25b/) | Customers can use it on public roads. |
+<!-- /next -->
+
 ## How they were judged
 
 - **Happened / Didn't:** the claim was specific enough to check, and the evidence is clear.
@@ -54,9 +92,7 @@ Some evidence is weaker than we would like: a few outcomes rely on company state
 
 ## Disagree with a verdict?
 
-[Open an issue](https://github.com/hitxueliang/2026-predictions-vs-reality/issues/new/choose) with a source, or edit [`data/predictions.json`](data/predictions.json) and run `node scripts/build.mjs`. The page, both READMEs and the checks all come from that file.
-
-Predictions due in 2027 are recorded in [`data/2027.json`](data/2027.json) and will be checked in December 2027.
+[Open an issue](https://github.com/hitxueliang/2026-predictions-vs-reality/issues/new/choose) with a source, or edit [`data/predictions.json`](data/predictions.json) or [`data/2027.json`](data/2027.json) and run `node scripts/build.mjs`. The page, both READMEs and the checks all come from that file.
 
 ## Disclosure
 
